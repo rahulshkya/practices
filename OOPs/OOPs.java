@@ -5,7 +5,7 @@ public class OOPs {
     public static void main(String[] args) {
         Horse h =new Horse();
         h.eat();
-        h.walk();
+        h.walk(); 
     }
 }
 
@@ -33,7 +33,7 @@ class student {
     int age;
     float percentage;
 
-    student(Str\ing name, int age) {
+    student(String name, int age) {
         this.name = name;
         this.age = age;
     }

@@ -2,11 +2,28 @@
 using namespace std;
 
 int main(){
-    //varible declaration
-    int age;
-    cin >> age;
-
-    age>18 ? cout << "You are eligible to vote" : cout << "You are not eligible to vote";
-  
+    test obj(10,20);
+    obj.display();
     return 0;
 }
+
+class test{
+    public:
+         int a;
+         int b;
+
+         test(int x,int y){
+            a=x;
+            b=y;
+         }
+         void display();
+    };
+
+  void test::display(){
+    cout<<"a="<<a<<endl;
+    cout<<"b="<<b<<endl;
+}
+
+
+
+

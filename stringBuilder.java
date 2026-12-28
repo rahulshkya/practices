@@ -3,8 +3,7 @@ public class stringBuilder {
 
     public static void main(String[] args) {
 
-        String str = "my name is rahul shakya";
-
+     
         String str1 = "aaabbcccdd";
         System.out.println(count(str1));
 

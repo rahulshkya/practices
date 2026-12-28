@@ -15,7 +15,6 @@ public class javaBasics {
 
         // Find maximum subarray sum
         for (int i = 0; i < numbers.length; i++) {
-
             int start = i;
 
             for (int j = i; j < numbers.length; j++) {
@@ -51,7 +50,7 @@ public class javaBasics {
     }
 
     public static int TrappingRainWater(int height[]) {
-
+        
         int n = height.length;
         int trappedwater = 0;
         int leftMax[] = new int[height.length];
@@ -70,8 +69,8 @@ public class javaBasics {
         for (int i = 0; i < n; i++) {
             int waterlevel = Math.min(leftMax[i], rightMax[i]);
             trappedwater += waterlevel - height[i];
-
         }
+
         return trappedwater;
     }
 
